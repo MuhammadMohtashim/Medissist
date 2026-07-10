@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medissist | Addressing Operational Friction in German Healthcare</title>
+    <meta name="description"
+        content="Medissist optimizes clinical workflows by eliminating manual administration, bridging language barriers, and consolidating fragmented patient data securely.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a class="logo" onclick="navigateTo('home')">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M19 10.5h-5.5V5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v5.5H5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5h5.5V19c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-5.5H19c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5z" />
+                </svg>
+                <span>Medissist</span>
+            </a>
+
+            <nav class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a id="nav-home" class="active" onclick="navigateTo('home')">Home</a></li>
+                    <li><a id="nav-pilot" onclick="navigateTo('pilot')">Pilot Program</a></li>
+                    <li><a id="nav-contact" onclick="navigateTo('contact')">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-controls">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light mode">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" style="width: 20px; height: 20px; display: none;" fill="none"
+                        stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" style="width: 20px; height: 20px;" fill="none" stroke="currentColor"
+                        stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button class="btn btn-primary" onclick="navigateTo('pilot')">Apply for Pilot</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- PAGE 1: LANDING PAGE -->
+        <div id="page-home" class="page active">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Addressing Operational Friction in <span>German Healthcare</span></h1>
+                    <p>Medissist optimizes the clinical workflow by eliminating manual administration, bridging language
+                        barriers, and centralizing fragmented patient data into a secure local-first dashboard.</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" onclick="navigateTo('pilot')">Apply for Pilot Program</button>
+                        <a href="#crisis-section" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <!-- Image section left empty to be filled up later as per instructions -->
+                    <div class="image-placeholder">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                            <polyline points="21 15 16 10 5 21"></polyline>
+                        </svg>
+                        <div class="image-placeholder-label">Medissist Dashboard Interface Mockup</div>
+                        <div class="image-placeholder-sub">Clinical Overview and Consolidated Patient Flow Display</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- German Healthcare Crisis Section -->
+            <section class="crisis-section" id="crisis-section">
+                <span class="section-tag">Systemic Friction</span>
+                <h2 class="section-title">Current Challenges in German Healthcare</h2>
+                <p class="section-subtitle">Extreme fragmentation and administrative requirements are overloading
+                    practice workflows and straining medical professionals.</p>
+
+                <div class="crisis-grid">
+                    <div class="card">
+                        <div class="card-icon crisis">
+                            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Non-Uniform Formats</h3>
+                        <p>Patient medical history is split across physical scans, handwritten notes, and incompatible
+                            software exports. Each format requires time-consuming manual review [1, 2].</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon crisis">
+                            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Broken or Absent Records</h3>
+                        <p>Missing referral letters and inconsistent diagnosis logging force doctors to reconstruct a
+                            patient's clinical history from highly fragmented data points [2, 3].</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon crisis">
+                            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-5m-7.5-3.5a16.507 16.507 0 002.25-5.155M2 9h4.25">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Language & Migration Barriers</h3>
+                        <p>With roughly 25% of Germany's population having a migration background, translation needs add
+                            significant time to already slowed clinical workflows [2, 4].</p>
+                    </div>
+                </div>
+
+                <!-- Systemic Overload Banner -->
+                <div class="banner">
+                    <div class="banner-text">
+                        <h3>A Systemic Deficit Under Crisis</h3>
+                        <p>Medical Assistants (MFA) are recognized as a shortage occupation (<em>Engpassberuf</em>),
+                            while Germany ranks near the bottom of surveyed nations in digital health readiness [2, 5,
+                            6, 7, 8].</p>
+                        <p>Starting in 2026, the Day One sick note reform requires medical certificates from day one of
+                            illness. Hausärzte project an influx of up to <strong>30 million additional visits</strong>
+                            for minor ailments, threatening to collapse clinic schedules [9, 12, 13].</p>
+                    </div>
+                    <div class="banner-stats">
+                        <div class="stat-item">
+                            <div class="stat-num">+30M</div>
+                            <div class="stat-desc">Est. Annual Patient Visits [13]</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num">50m</div>
+                            <div class="stat-desc">Physician Time Lost Daily [2, 15]</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Medissist Solutions Section -->
+            <section class="solutions-section">
+                <span class="section-tag solution">The Remedy</span>
+                <h2 class="section-title">How Medissist Helps</h2>
+                <p class="section-subtitle">By eliminating manual data reassembly and automating ingestion, Medissist
+                    recovers lost clinical time for doctors and staff.</p>
+
+                <div class="crisis-grid">
+                    <div class="card">
+                        <div class="card-icon solution">
+                            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Removes Format Penalty</h3>
+                        <p>Scans, structured exports, and free text are ingested into a single searchable record, making
+                            history reassembly cost zero extra time.</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon solution">
+                            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Bridges Language Barriers</h3>
+                        <p>Format- and language-agnostic data ingestion helps reach patients facing language barriers
+                            without requiring manual translation delays.</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon solution">
+                            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Optimizes MFA Triage</h3>
+                        <p>Supports MFAs during initial intake, cutting down chart review time at first contact rather
+                            than leaving it entirely to the physician.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Practical Applications / Use Cases (Interactive Switcher) -->
+            <section class="use-cases-section">
+                <h2 class="section-title" style="text-align: center;">Clinical Use Cases</h2>
+                <p class="section-subtitle" style="text-align: center; margin-left: auto; margin-right: auto;">See how
+                    Medissist performs in real-world clinic operations.</p>
+
+                <div class="use-case-switcher">
+                    <button class="switcher-btn active" onclick="switchUseCase(0)">Day One Sick Leave</button>
+                    <button class="switcher-btn" onclick="switchUseCase(1)">MFA Intake Support</button>
+                    <button class="switcher-btn" onclick="switchUseCase(2)">Multimorbid Diagnostics</button>
+                    <button class="switcher-btn" onclick="switchUseCase(3)">Elderly Polypharmacy</button>
+                    <button class="switcher-btn" onclick="switchUseCase(4)">ER Handoffs</button>
+                </div>
+
+                <div class="use-case-display" id="use-case-content">
+                    <!-- Dynamic content loaded by script.js -->
+                    <div class="use-case-details">
+                        <h3 id="use-case-title">Managing the "Day One" Sick-Leave Influx</h3>
+                        <p id="use-case-text">When a patient requests a certificate for a minor illness, their
+                            consolidated history surfaces instantly instead of requiring a manual chart review. The
+                            doctor can quickly confirm the ailment is minor, rule out underlying complications, and move
+                            to the next patient.</p>
+                        <div class="use-case-benefit">
+                            <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" stroke-width="2.5"
+                                viewBox="0 0 24 24">
+                                <path d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span id="use-case-benefit-text">Saves up to 4 minutes per certificate review</span>
+                        </div>
+                    </div>
+                    <div class="use-case-image">
+                        <div class="image-placeholder">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <path
+                                    d="M9 17v-2m3 2v-4m3 4v-6m2 10H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2z">
+                                </path>
+                            </svg>
+                            <div class="image-placeholder-label">Workflow Diagram</div>
+                            <div class="image-placeholder-sub">Day One Triage Path Mapping</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Architectural Innovation -->
+            <section class="architecture-section">
+                <span class="section-tag solution">Safety First</span>
+                <h2 class="section-title">Why Current Systems Fall Short & Our Innovation</h2>
+                <p class="section-subtitle">Traditional AI models risk patient privacy and hallucinate diagnostics.
+                    Medissist is engineered specifically for clinics using a dedicated security and intelligence
+                    architecture.</p>
+
+                <div class="arch-grid">
+                    <div class="arch-list">
+                        <div class="arch-item">
+                            <div class="arch-bullet">1</div>
+                            <div class="arch-text">
+                                <h4>Bounded Correction, Not Free Generation</h4>
+                                <p>Imperfect source text is corrected strictly against a fixed clinical vocabulary. The
+                                    system cannot invent plausible but false medical terms.</p>
+                            </div>
+                        </div>
+                        <div class="arch-item">
+                            <div class="arch-bullet">2</div>
+                            <div class="arch-text">
+                                <h4>Dual-Mode Retrieval & Two-Tier Reasoning</h4>
+                                <p>Queries are matched by semantic meaning and exact term in parallel. Verified record
+                                    fragments are identified verbatim before being processed for cited answers.</p>
+                            </div>
+                        </div>
+                        <div class="arch-item">
+                            <div class="arch-bullet">3</div>
+                            <div class="arch-text">
+                                <h4>Local-Only Inference & Session Memory</h4>
+                                <p>All operations run on local hardware controlled by the practice. Data never leaves
+                                    the site, and memory clears immediately after the consultation ends.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="arch-visual">
+                        <div class="image-placeholder">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z">
+                                </path>
+                            </svg>
+                            <div class="image-placeholder-label">Modular Intelligence Stack Diagram</div>
+                            <div class="image-placeholder-sub">Local Inference & Closed-Loop Verification Pipeline</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Video Showcase Section -->
+            <section class="video-showcase-section" style="padding: 5rem 0; border-top: 1px solid var(--border-color);">
+                <h2 class="section-title" style="text-align: center;">See Our Work in Action</h2>
+                <p class="section-subtitle" style="text-align: center; margin-left: auto; margin-right: auto;">Watch how
+                    Medissist handles clinical records and automates patient intake seamlessly.</p>
+                <div class="video-container"
+                    style="max-width: 800px; margin: 0 auto; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border-radius: 8px; overflow: hidden; aspect-ratio: 16/9;">
+                    <video controls preload="metadata"
+                        style="width: 100%; height: 100%; display: block; background-color: #000;">
+                        <source src="https://pub-684a0beff4264b939067bccdc42fee5d.r2.dev/Medissist.mp4"
+                            type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </section>
+
+            <!-- References Section -->
+            <section class="references-section">
+                <h4>References & Data Sources</h4>
+                <ul class="ref-list">
+                    <li>[1] Analysis of Structural Crises in the German Healthcare System (2026)</li>
+                    <li>[2] Gutachten 2024 des Sachverständigenrates Gesundheit (SVR)</li>
+                    <li>[3] Komplexer Versorgungsbedarf in einem fragmentierten Gesundheitssystem (U. Köln)</li>
+                    <li>[4] Lack of Common Language Obstacles in Healthcare (2020)</li>
+                    <li>[5] MFA-Mangel: Die unsichtbare Krise in deutschen Arztpraxen (2024)</li>
+                    <li>[6] MFA-Mangel hat Konsequenzen für die Versorgung (KVHB Bremen)</li>
+                    <li>[7] Bertelsmann Stiftung: #SmartHealthSystems Comparison</li>
+                    <li>[9] Abschaffung der Telefon-AU und Krankschreibung ab 1. Tag (Deutsches Ärzteblatt)</li>
+                    <li>[12] Hausärzte beurteilen Reformplan als „absolut katastrophal” (FOCUS online 2026)</li>
+                    <li>[13] Vertragsärzte rechnen mit 30M zusätzlichen Besuchen (Deutsches Ärzteblatt)</li>
+                    <li>[14] Bürokratie in der Arztpraxis (Nixi AI)</li>
+                </ul>
+            </section>
+        </div>
+
+
+        <!-- PAGE 2: PILOT APPLICATION FORM -->
+        <div id="page-pilot" class="page">
+            <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+                <span class="section-tag solution">Apply Now</span>
+                <h2 class="section-title">Apply for the Medissist Pilot Program</h2>
+                <p style="color: var(--text-secondary);">We are currently accepting a limited number of medical
+                    practices and Hausarzt clinics in Germany to participate in our early access deployment program.</p>
+            </div>
+
+            <div class="form-container">
+                <form id="pilot-form" onsubmit="handlePilotSubmit(event)">
+                    <div class="form-group">
+                        <label for="practice-name">Practice / Clinic Name</label>
+                        <input type="text" id="practice-name" class="form-control"
+                            placeholder="e.g., Gemeinschaftspraxis Dr. Müller & Kollegen" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-name">Primary Contact Person</label>
+                        <input type="text" id="contact-name" class="form-control"
+                            placeholder="e.g., Dr. Med. Anna Müller" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Work Email Address</label>
+                        <input type="email" id="email" class="form-control"
+                            placeholder="e.g., kontakt@praxis-mueller.de" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="e.g., +49 89 123456" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="practice-type">Type of Practice</label>
+                        <select id="practice-type" class="form-control">
+                            <option value="gp">General Practitioner / Hausarzt</option>
+                            <option value="specialist">Specialist Practice</option>
+                            <option value="mvz">Medizinisches Versorgungszentrum (MVZ)</option>
+                            <option value="hospital">Hospital / Emergency Unit</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comments">Expected daily patient intake & existing EHR software</label>
+                        <textarea id="comments" class="form-control"
+                            placeholder="Briefly let us know your clinic's primary software system and any specific triage challenges you face..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Pilot Program
+                        Application</button>
+                </form>
+
+                <div class="form-success" id="pilot-success">
+                    <div class="form-success-icon">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path d="M5 13l4 4L19 7"></path>
+                        </svg>
+                    </div>
+                    <h3>Application Submitted Successfully!</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">Vielen Dank. Our clinical onboarding
+                        team will review your practice requirements and get back to you within 2 business days.</p>
+                    <button class="btn btn-secondary" style="margin-top: 1.5rem;" onclick="resetForm()">Submit Another
+                        Application</button>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- PAGE 3: CONTACT PAGE -->
+        <div id="page-contact" class="page">
+            <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Contact Medissist</h2>
+                <p style="color: var(--text-secondary);">Have questions about local hardware deployment, GDPR
+                    compliance, or custom EHR integration? Reach out to our Munich-based support team.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Headquarters</h4>
+                            <p>Medissist Health Technologies GmbH<br>Leopoldstraße 120, 80802 München, Germany</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email Enquiries</h4>
+                            <p>General Info: <a href="mailto:info@medissist.de"
+                                    style="color: var(--primary); text-decoration: none;">info@medissist.de</a><br>Pilot
+                                Support: <a href="mailto:pilot@medissist.de"
+                                    style="color: var(--primary); text-decoration: none;">pilot@medissist.de</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Hotline & Urgent Support</h4>
+                            <p>Phone: +49 (0) 89 555-8930<br>Mon - Fri: 08:00 - 17:00 CET</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <div class="image-placeholder" style="height: 100%; min-height: 300px;">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7">
+                            </path>
+                        </svg>
+                        <div class="image-placeholder-label">Interactive Map Placeholder</div>
+                        <div class="image-placeholder-sub">Leopoldstraße 120, München (HQ location map)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <a class="logo" onclick="navigateTo('home')" style="cursor: pointer;">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M19 10.5h-5.5V5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v5.5H5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5h5.5V19c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-5.5H19c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5z" />
+                    </svg>
+                    <span>Medissist</span>
+                </a>
+                <p>Designed to reduce medical administrative load. Built in Germany for European healthcare providers
+                    under strict GDPR compliance guidelines.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a onclick="navigateTo('home')">Home / Core Solution</a></li>
+                    <li><a onclick="navigateTo('pilot')">Pilot Program Form</a></li>
+                    <li><a onclick="navigateTo('contact')">Contact Team</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#crisis-section">German Healthcare Crisis</a></li>
+                    <li><a onclick="navigateTo('contact')">Hotline Support</a></li>
+                    <li><a href="https://www.svr-gesundheit.de/" target="_blank" rel="noopener">SVR Gutachten 2024</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Powered By / Supporters Section -->
+        <div class="powered-by-container"
+            style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border-color); text-align: center;">
+            <h5
+                style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 1.5rem; font-weight: 700;">
+                Powered By & Supported By</h5>
+            <div class="supporter-logos"
+                style="display: flex; justify-content: center; align-items: center; gap: 3rem; flex-wrap: wrap;">
+                <a href="https://example.com/partner1" target="_blank" rel="noopener" class="partner-logo-link"
+                    style="opacity: 0.6; transition: var(--transition); text-decoration: none; color: inherit;"
+                    onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">
+                    <div
+                        style="display: flex; align-items: center; gap: 0.5rem; border: 1px dashed var(--border-color); padding: 0.5rem 1rem; border-radius: var(--radius-sm);">
+                        <svg style="width: 20px; height: 20px; stroke: currentColor; stroke-width: 2; fill: none;"
+                            viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                        </svg>
+                        <span style="font-size: 0.9rem; font-weight: 600;">Partner One</span>
+                    </div>
+                </a>
+                <a href="https://example.com/partner2" target="_blank" rel="noopener" class="partner-logo-link"
+                    style="opacity: 0.6; transition: var(--transition); text-decoration: none; color: inherit;"
+                    onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">
+                    <div
+                        style="display: flex; align-items: center; gap: 0.5rem; border: 1px dashed var(--border-color); padding: 0.5rem 1rem; border-radius: var(--radius-sm);">
+                        <svg style="width: 20px; height: 20px; stroke: currentColor; stroke-width: 2; fill: none;"
+                            viewBox="0 0 24 24">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        <span style="font-size: 0.9rem; font-weight: 600;">Partner Two</span>
+                    </div>
+                </a>
+                <a href="https://example.com/partner3" target="_blank" rel="noopener" class="partner-logo-link"
+                    style="opacity: 0.6; transition: var(--transition); text-decoration: none; color: inherit;"
+                    onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">
+                    <div
+                        style="display: flex; align-items: center; gap: 0.5rem; border: 1px dashed var(--border-color); padding: 0.5rem 1rem; border-radius: var(--radius-sm);">
+                        <svg style="width: 20px; height: 20px; stroke: currentColor; stroke-width: 2; fill: none;"
+                            viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"></path>
+                        </svg>
+                        <span style="font-size: 0.9rem; font-weight: 600;">Partner Three</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Medissist Health Technologies GmbH. All rights reserved.</p>
+            <p>GDPR Compliant | Local-only Inference Security Architecture</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
