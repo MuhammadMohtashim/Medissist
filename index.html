@@ -250,52 +250,47 @@
                 </div>
             </section>
 
-            <!-- Architectural Innovation -->
+<!-- Architectural Innovation -->
             <section class="architecture-section">
                 <span class="section-tag solution">Safety First</span>
                 <h2 class="section-title">Why Current Systems Fall Short & Our Innovation</h2>
-                <p class="section-subtitle">Traditional AI models risk patient privacy and hallucinate diagnostics.
-                    Medissist is engineered specifically for clinics using a dedicated security and intelligence
-                    architecture.</p>
+                <p class="section-subtitle">Traditional cloud-hosted AI models present severe compliance risks regarding patient data privacy and are inherently prone to generating clinical hallucinations. Medissist avoids these systematic flaws entirely by using a purpose-built, highly constrained local security and intelligence architecture.</p>
 
-                <div class="arch-grid">
-                    <div class="arch-list">
-                        <div class="arch-item">
-                            <div class="arch-bullet">1</div>
-                            <div class="arch-text">
-                                <h4>Bounded Correction, Not Free Generation</h4>
-                                <p>Imperfect source text is corrected strictly against a fixed clinical vocabulary. The
-                                    system cannot invent plausible but false medical terms.</p>
-                            </div>
-                        </div>
-                        <div class="arch-item">
-                            <div class="arch-bullet">2</div>
-                            <div class="arch-text">
-                                <h4>Dual-Mode Retrieval & Two-Tier Reasoning</h4>
-                                <p>Queries are matched by semantic meaning and exact term in parallel. Verified record
-                                    fragments are identified verbatim before being processed for cited answers.</p>
-                            </div>
-                        </div>
-                        <div class="arch-item">
-                            <div class="arch-bullet">3</div>
-                            <div class="arch-text">
-                                <h4>Local-Only Inference & Session Memory</h4>
-                                <p>All operations run on local hardware controlled by the practice. Data never leaves
-                                    the site, and memory clears immediately after the consultation ends.</p>
-                            </div>
+                <div class="arch-extended-layout" style="margin-top: 3rem; display: flex; flex-direction: column; gap: 2.5rem;">
+                    
+                    <!-- Pillar 1 -->
+                    <div class="arch-item" style="display: flex; gap: 1.5rem; align-items: flex-start; padding-bottom: 2rem; border-bottom: 1px solid var(--border-color);">
+                        <div class="arch-bullet" style="flex-shrink: 0; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: var(--primary-light); color: var(--primary-color); border-radius: 50%; font-weight: 700; font-size: 1.1rem;">1</div>
+                        <div class="arch-text">
+                            <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem; color: var(--text-main);">Bounded Correction, Not Free Generation</h4>
+                            <p style="line-height: 1.6; color: var(--text-muted); margin: 0;">
+                                Rather than relying on open-ended autoregressive decoding token generation—which allows models to invent plausible but entirely fabricated medical conditions—Medissist forces a strict deterministic filter over raw transcripts. Imperfect source text and fragmented shorthand are systematically normalized and validated directly against a static, verified clinical vocabulary database. By locking the model's output distribution to verified terminologies, the system structurally eliminates the possibility of fabricating diagnostics, phantom symptoms, or nonexistent pharmaceuticals.
+                            </p>
                         </div>
                     </div>
-                    <div class="arch-visual">
-                        <div class="image-placeholder">
-                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z">
-                                </path>
-                            </svg>
-                            <div class="image-placeholder-label">Modular Intelligence Stack Diagram</div>
-                            <div class="image-placeholder-sub">Local Inference & Closed-Loop Verification Pipeline</div>
+
+                    <!-- Pillar 2 -->
+                    <div class="arch-item" style="display: flex; gap: 1.5rem; align-items: flex-start; padding-bottom: 2rem; border-bottom: 1px solid var(--border-color);">
+                        <div class="arch-bullet" style="flex-shrink: 0; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: var(--primary-light); color: var(--primary-color); border-radius: 50%; font-weight: 700; font-size: 1.1rem;">2</div>
+                        <div class="arch-text">
+                            <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem; color: var(--text-main);">Dual-Mode Retrieval & Two-Tier Reasoning Pipeline</h4>
+                            <p style="line-height: 1.6; color: var(--text-muted); margin: 0;">
+                                Our closed-loop verification pipeline splits every query into parallel indexing tracks: dense semantic vector search and sparse token-exact keyword matching. Verified internal record fragments must pass an algorithmic relevance threshold and be pulled verbatim before they are introduced into the local context window. Once isolated, a strict two-tier reasoning engine synthesizes the text, explicitly enforcing a rule that any output claim must append a direct, traceable pointer back to the source text fragments, preventing the system from abstracting beyond the provided facts.
+                            </p>
                         </div>
                     </div>
+
+                    <!-- Pillar 3 -->
+                    <div class="arch-item" style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                        <div class="arch-bullet" style="flex-shrink: 0; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: var(--primary-light); color: var(--primary-color); border-radius: 50%; font-weight: 700; font-size: 1.1rem;">3</div>
+                        <div class="arch-text">
+                            <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem; color: var(--text-main);">Local-Only Inference & Transient Session Memory</h4>
+                            <p style="line-height: 1.6; color: var(--text-muted); margin: 0;">
+                                To remain fully air-gapped and immune to external vulnerabilities, all neural network inference steps run entirely on on-premise hardware local to the clinical practice. Protected health information (PHI) never leaves the physical boundaries of the site, neutralizing any risks related to third-party data processing or leakage. Furthermore, session states are treated as strictly transient: the temporary context window memory allocations are actively purged and overwritten immediately following the formal conclusion of the patient consultation.
+                            </p>
+                        </div>
+                    </div>
+
                 </div>
             </section>
 
@@ -517,53 +512,43 @@
             </div>
         </div>
 
-        <!-- Powered By / Supporters Section -->
-        <div class="powered-by-container"
-            style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border-color); text-align: center;">
-            <h5
-                style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 1.5rem; font-weight: 700;">
-                Powered By & Supported By</h5>
-            <div class="supporter-logos"
-                style="display: flex; justify-content: center; align-items: center; gap: 3rem; flex-wrap: wrap;">
-                <a href="https://example.com/partner1" target="_blank" rel="noopener" class="partner-logo-link"
-                    style="opacity: 0.6; transition: var(--transition); text-decoration: none; color: inherit;"
-                    onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">
-                    <div
-                        style="display: flex; align-items: center; gap: 0.5rem; border: 1px dashed var(--border-color); padding: 0.5rem 1rem; border-radius: var(--radius-sm);">
-                        <svg style="width: 20px; height: 20px; stroke: currentColor; stroke-width: 2; fill: none;"
-                            viewBox="0 0 24 24">
-                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
-                        </svg>
-                        <span style="font-size: 0.9rem; font-weight: 600;">Partner One</span>
-                    </div>
-                </a>
-                <a href="https://example.com/partner2" target="_blank" rel="noopener" class="partner-logo-link"
-                    style="opacity: 0.6; transition: var(--transition); text-decoration: none; color: inherit;"
-                    onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">
-                    <div
-                        style="display: flex; align-items: center; gap: 0.5rem; border: 1px dashed var(--border-color); padding: 0.5rem 1rem; border-radius: var(--radius-sm);">
-                        <svg style="width: 20px; height: 20px; stroke: currentColor; stroke-width: 2; fill: none;"
-                            viewBox="0 0 24 24">
-                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                        </svg>
-                        <span style="font-size: 0.9rem; font-weight: 600;">Partner Two</span>
-                    </div>
-                </a>
-                <a href="https://example.com/partner3" target="_blank" rel="noopener" class="partner-logo-link"
-                    style="opacity: 0.6; transition: var(--transition); text-decoration: none; color: inherit;"
-                    onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">
-                    <div
-                        style="display: flex; align-items: center; gap: 0.5rem; border: 1px dashed var(--border-color); padding: 0.5rem 1rem; border-radius: var(--radius-sm);">
-                        <svg style="width: 20px; height: 20px; stroke: currentColor; stroke-width: 2; fill: none;"
-                            viewBox="0 0 24 24">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"></path>
-                        </svg>
-                        <span style="font-size: 0.9rem; font-weight: 600;">Partner Three</span>
-                    </div>
-                </a>
-            </div>
-        </div>
+        /powered by section
+<div class="powered-by-container" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border-color); text-align: center;">
+    <h5 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 2rem; font-weight: 700;">
+        Powered By & Supported By
+    </h5>
+    
+    <div class="supporter-logos" style="display: flex; justify-content: center; align-items: flex-end; gap: 3.5rem; flex-wrap: wrap;">
+        
+        <a href="https://www.exist.de" target="_blank" rel="noopener" class="partner-logo-link"
+           style="display: flex; flex-direction: column; align-items: center; gap: 0.75rem; opacity: 0.7; transition: opacity 0.2s ease, transform 0.2s ease; text-decoration: none; color: inherit;"
+           onmouseover="this.style.opacity='1'; this.style.transform='translateY(-2px)'" 
+           onmouseout="this.style.opacity='0.7'; this.style.transform='translateY(0)'">
+            
+            <img src="exist_logo_darkblue_rgb_claim.svg" alt="EXIST Logo" style="height: 45px; width: auto; display: block;">
+            <span style="font-size: 0.85rem; font-weight: 600;">EXIST</span>
+        </a>
+
+        <a href="https://www.bmwk.de" target="_blank" rel="noopener" class="partner-logo-link"
+           style="display: flex; flex-direction: column; align-items: center; gap: 0.75rem; opacity: 0.7; transition: opacity 0.2s ease, transform 0.2s ease; text-decoration: none; color: inherit;"
+           onmouseover="this.style.opacity='1'; this.style.transform='translateY(-2px)'" 
+           onmouseout="this.style.opacity='0.7'; this.style.transform='translateY(0)'">
+            
+            <img src="BMWE_de_v3__Web_farbig.svg" alt="BMWK Logo" style="height: 45px; width: auto; display: block;">
+            <span style="font-size: 0.85rem; font-weight: 600;">BMWK</span>
+        </a>
+
+        <a href="https://www.uni-ulm.de/" target="_blank" rel="noopener" class="partner-logo-link"
+           style="display: flex; flex-direction: column; align-items: center; gap: 0.75rem; opacity: 0.7; transition: opacity 0.2s ease, transform 0.2s ease; text-decoration: none; color: inherit;"
+           onmouseover="this.style.opacity='1'; this.style.transform='translateY(-2px)'" 
+           onmouseout="this.style.opacity='0.7'; this.style.transform='translateY(0)'">
+            
+            <img src="logo-uni-ulm.svg" alt="Universität Ulm Logo" style="height: 45px; width: auto; display: block;">
+            <span style="font-size: 0.85rem; font-weight: 600;">Universität Ulm</span>
+        </a>
+
+    </div>
+</div>
 
         <div class="footer-bottom">
             <p>&copy; 2026 Medissist Health Technologies GmbH. All rights reserved.</p>
